@@ -6,14 +6,25 @@ Roadmap:
 * Create categorizes, unclear how. Likely will be handled in subfolders, by continent.
 
 Ex. Mainland\
+
     \Esushka
+
     \Fored
+
     \Fueh
+
     \Jaraku
+
     \Phviteni
+
     \Sarushon
+
     \Vuetana
+
 Lirunora\
+
 \CITY
+
 \CITY2
+
 \SUBLOCALE
